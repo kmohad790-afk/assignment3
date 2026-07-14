@@ -1,0 +1,85 @@
+number 01:
+
+name = "Mohad Khan"
+age = 17
+city = "Karachi"
+classs = "1st year"
+
+print("My Bio")
+print("Name:\t", name)
+print("Age:\t", age)
+print("City:\t", city)
+print("Class:\t", classs)
+
+
+number 02:
+
+
+a = 10
+b = 5
+
+#Arithmetic Operations
+print("Addition:\t", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+print("Modulus:", a % b)
+print("Exponentiation:", a ** b)
+print("Floor Division:", a // b)
+
+# Comparison Operations
+print("Equal to:", a == b)
+print("Not equal to:", a != b)
+print("Less than:", a < b)
+print("Greater than:", a > b)
+print("Less than or equal to:", a <= b)
+print("Greater than or equal to:", a >= b)
+
+#Assignment Operations
+a = 10
+a += 5
+print(a)
+a -= 2
+print(a)
+
+#Logical Operations
+print(a > b and b > 0)
+print(a > b or b > 10)
+print(not(a > b))
+
+
+
+number 03:
+
+
+english = 95 
+islamiat = 93
+maths = 90
+ 
+total_maks = 300
+
+obtained_marks = english + islamiat + maths
+
+percentage = (obtained_marks / total_maks) * 100    
+
+print("English:", english)
+print("Islamiat:", islamiat)
+print("Maths:", maths)
+print("obtained_marks:", obtained_marks)
+print("Total Marks:", total_maks)
+print("Percentage:", percentage)
+
+
+number 04:
+
+
+print("Name:\tMohad Khan")
+print("Father Name:\tMasroor Ahmed")
+print("Date of Birth:\t24/9/2009")
+
+
+
+
+
+
+
